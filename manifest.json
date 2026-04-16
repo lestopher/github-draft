@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Non-Draft PR Filter",
+  "version": "0.1.0",
+  "description": "Automatically excludes draft pull requests from GitHub repository pull request listings.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://github.com/*"
+      ],
+      "js": [
+        "src/normalize.js",
+        "src/content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "github-non-draft-filter@example.com"
+    }
+  }
+}

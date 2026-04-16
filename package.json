@@ -1,0 +1,9 @@
+{
+  "name": "github-non-draft-pr-filter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser extension that defaults GitHub repository pull request lists to draft:false.",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
